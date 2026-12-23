@@ -1,0 +1,11 @@
+# --- private data & runtime artifacts (never publish) ---
+private_audit_vault/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.log.*
+*.pid
+*.lock
+
+# engine internals stay local-only (see .git/info/exclude in the private checkout)

@@ -1,0 +1,142 @@
+{
+  "alert_ratio": 0.5,
+  "alert_rule": "alert iff allow_alert and anomaly_score >= alert_ratio and closeness_anomaly <= anomaly_closeness_max",
+  "allow_alert": false,
+  "anomaly_closeness_max": 5.0,
+  "holdout_locked": "../grid-freq-gte-eval/holdouts/eu_grid_freq_holdout.json",
+  "holdout_sha256": "82b2da6e5b22602b636f988df0ac5878fe7a76f6fd3fdca18f066e0c70e46381",
+  "holdout_used_for_tuning": false,
+  "label_rule_in_holdout": {
+    "labels_confirmed": false,
+    "mode": "entso_e_band_sustained_excursion",
+    "rule": "{\"nominal_hz\": 50.0, \"band_hz\": 0.05, \"min_run_s\": 60}",
+    "step": 30,
+    "type": "domain_proxy_labels_not_operator_ground_truth",
+    "window": 60
+  },
+  "label_source": "holdout_proxy_labels",
+  "labels_confirmed": false,
+  "router": "two_sided",
+  "scorer": {
+    "aggregator": "max",
+    "k": 5,
+    "reducer": "mean",
+    "whiten_mode": "zscore"
+  },
+  "source": "eu_grid_freq",
+  "top_candidates": [
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 5.0,
+      "f1": 0.13559322033898305,
+      "fn": 23,
+      "fp": 79,
+      "precision": 0.09195402298850575,
+      "recall": 0.25806451612903225,
+      "tp": 8
+    },
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 12.008964059122333,
+      "f1": 0.13445378151260504,
+      "fn": 23,
+      "fp": 80,
+      "precision": 0.09090909090909091,
+      "recall": 0.25806451612903225,
+      "tp": 8
+    },
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 2.5,
+      "f1": 0.13333333333333333,
+      "fn": 27,
+      "fp": 25,
+      "precision": 0.13793103448275862,
+      "recall": 0.12903225806451613,
+      "tp": 4
+    },
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 4.0,
+      "f1": 0.125,
+      "fn": 24,
+      "fp": 74,
+      "precision": 0.08641975308641975,
+      "recall": 0.22580645161290322,
+      "tp": 7
+    },
+    {
+      "alert_ratio": 0.4200673550658747,
+      "anomaly_closeness_max": 12.008964059122333,
+      "f1": 0.11764705882352941,
+      "fn": 14,
+      "fp": 241,
+      "precision": 0.06589147286821706,
+      "recall": 0.5483870967741935,
+      "tp": 17
+    },
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 3.5,
+      "f1": 0.11650485436893204,
+      "fn": 25,
+      "fp": 66,
+      "precision": 0.08333333333333333,
+      "recall": 0.1935483870967742,
+      "tp": 6
+    },
+    {
+      "alert_ratio": 0.5,
+      "anomaly_closeness_max": 3.0,
+      "f1": 0.1149425287356322,
+      "fn": 26,
+      "fp": 51,
+      "precision": 0.08928571428571429,
+      "recall": 0.16129032258064516,
+      "tp": 5
+    },
+    {
+      "alert_ratio": 0.4200673550658747,
+      "anomaly_closeness_max": 5.0,
+      "f1": 0.10989010989010989,
+      "fn": 16,
+      "fp": 227,
+      "precision": 0.06198347107438017,
+      "recall": 0.4838709677419355,
+      "tp": 15
+    },
+    {
+      "alert_ratio": 0.4200673550658747,
+      "anomaly_closeness_max": 4.0,
+      "f1": 0.09795918367346938,
+      "fn": 19,
+      "fp": 202,
+      "precision": 0.056074766355140186,
+      "recall": 0.3870967741935484,
+      "tp": 12
+    },
+    {
+      "alert_ratio": 0.4200673550658747,
+      "anomaly_closeness_max": 3.5,
+      "f1": 0.09216589861751152,
+      "fn": 21,
+      "fp": 176,
+      "precision": 0.053763440860215055,
+      "recall": 0.3225806451612903,
+      "tp": 10
+    }
+  ],
+  "train_best": {
+    "alert_ratio": 0.5,
+    "anomaly_closeness_max": 5.0,
+    "f1": 0.13559322033898305,
+    "fn": 23,
+    "fp": 79,
+    "precision": 0.09195402298850575,
+    "recall": 0.25806451612903225,
+    "tp": 8
+  },
+  "train_positives": 31,
+  "train_scored_windows": 2578,
+  "tuned_on": "train_only"
+}

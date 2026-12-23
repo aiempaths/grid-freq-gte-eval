@@ -1,0 +1,47 @@
+{
+  "allow_alert": false,
+  "holdout": "holdouts/eu_grid_freq_holdout.json",
+  "label_rule": {
+    "labels_confirmed": false,
+    "mode": "entso_e_band_sustained_excursion",
+    "rule": "{\"nominal_hz\": 50.0, \"band_hz\": 0.05, \"min_run_s\": 60}",
+    "step": 30,
+    "type": "domain_proxy_labels_not_operator_ground_truth",
+    "window": 60
+  },
+  "labels_confirmed": false,
+  "llm": null,
+  "pipeline": {
+    "auc": 0.6322049405306496,
+    "f1": 0.048780487804878044,
+    "fn": 8,
+    "fp": 148,
+    "n": 1105,
+    "positives": 12,
+    "precision": 0.02631578947368421,
+    "recall": 0.3333333333333333,
+    "tn": 945,
+    "tp": 4,
+    "wilson95": [
+      0.01028006956146572,
+      0.06570477659001114
+    ]
+  },
+  "positives": 12,
+  "sample_every": 5,
+  "source": "eu_grid_freq",
+  "threshold": {
+    "auc": null,
+    "f1": null,
+    "fn": 2,
+    "fp": 0,
+    "n": 221,
+    "positives": 2,
+    "precision": null,
+    "recall": 0.0,
+    "tn": 219,
+    "tp": 0,
+    "wilson95": null
+  },
+  "windows": 1105
+}

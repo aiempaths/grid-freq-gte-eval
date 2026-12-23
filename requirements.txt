@@ -1,0 +1,5 @@
+# Deps for the published eval clients (probe.py, eval_external_events.py, build_holdout.py).
+# The private engine keeps its own environment and is not part of this public repo.
+requests>=2.31
+numpy>=1.24
+scikit-learn>=1.3
